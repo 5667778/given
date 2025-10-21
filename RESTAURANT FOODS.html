@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ 
+  <title>www.fastfoods.com</title>
+  <style>
+    h2 {
+      color: green;
+      font-family: "Elephant", serif;
+    }
+
+    li {
+      color: green;
+    }
+
+    p {
+      font-size: 30px;
+      font-family: Verdana, sans-serif;
+    }
+
+    ul {
+      list-style-type: square; 
+      padding-left: 40px;
+      font-size: 18px;
+    }
+
+    body {
+      background-color: purple;
+      color: YELLOW;
+    }
+
+    img {
+      display: block;
+      margin: 50px auto;
+      border: 4px solid blue;
+      max-width: 200%;
+      height: auto;}
+   
+    .center-text {
+      text-align: center;
+    }
+
+  </style>
+
+  <script>
+     function greet() {
+  alert("🍔 Enjoy your meal at Fast Feast!");
+}
+
+   document.addEventListener('DOMContentLoaded', () => {
+  const orderButtons = document.querySelectorAll('.order-btn');
+  const totalBtn = document.getElementById('calculate-total');
+  const totalDisplay = document.getElementById('total-display');
+
+  orderButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      // your code
+    });
+  });
+
+  totalBtn.addEventListener('click', () => {
+    // your code
+  });
+});
+
+
+     alert("WELCOME TO MY SITE");
+
+    totalBtn.addEventListener('click', () => {
+      let sum = 0;
+      document.querySelectorAll('.menu-item').forEach(item => {
+        const price = parseFloat(item.querySelector('.price').dataset.price);
+        const quantity = parseInt(item.querySelector('input').value);
+        sum += price * quantity;
+      });
+      totalDisplay.textContent = `Total Order Cost: $${sum.toFixed(2)}`;
+    });
+
+  
+Input massege "WELCOME TO MY SITE"() 
+
+
+  </script>
+</head>
+<body>
+
+  <h2>Welcome to Fast Feast!</h2>
+  <p>Delicious food, delivered fast.</p>
+
+  <ul>
+    <li>Burgers</li>
+    <li>Pizzas</li>
+    <li>Fries</li>
+  </ul>
+
+  <img src= "C:\Users\HP\Downloads\fast food.jpeg">
+  <p class="center-text">fresh juice and Fries </p>
+
+  <img src= "C:\Users\HP\Downloads\FIRST FOOD.jpeg">
+<p this is one of your fauvorite delicacies enjoy it </p>
+
+</body>
+</html>
